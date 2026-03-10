@@ -1,0 +1,5 @@
+# Ignorar archivos grandes y temporales
+*.rar
+*.log
+.vscode/
+__pycache__/
